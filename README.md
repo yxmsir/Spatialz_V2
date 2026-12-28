@@ -1,5 +1,7 @@
 # SpatialZ
 
+**[Open the SpatialZ tutorial](https://spatialz-v2.readthedocs.io/en/latest/)**
+
 SpatialZ fills gaps between aligned spatial transcriptomics sections by predicting cell positions, cell types, and gene expression in virtual sections.
 
 This repository includes a revised implementation of [SpatialZ](https://github.com/senlin-lin/SpatialZ) and two mouse brain examples.
